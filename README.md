@@ -1,2 +1,2 @@
-# LinuxProgrammingWithRaspberry5
-LinuxProgrammingWithRaspberry5
+# LinuxProgrammingWithRaspberryPi5
+Linux Programming With Raspberry Pi 5
