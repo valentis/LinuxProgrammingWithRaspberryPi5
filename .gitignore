@@ -1,0 +1,35 @@
+# 요청하신 제외 디렉터리
+Appendix/GStreamer/gst-rtsp-server/
+Appendix/GStreamer/gstshark_*/
+
+# GitHub 100MB 제한 초과 대용량 모델 파일
+Chapter11/yolov3.weights
+
+# 로그 및 임시 파일
+*.log
+*.swp
+*~
+.DS_Store
+
+# 컴파일된 바이너리 및 빌드 산출물
+Chapter12/gpiosignal_module/catch_signal
+*.o
+*.out
+*.so
+*.so.*
+*.a
+
+# 커널 모듈 빌드 산출물 (Chapter12)
+*.ko
+*.mod
+*.mod.c
+*.order
+*.symvers
+.tmp_versions/
+
+# Qt 빌드 산출물 (Chapter10, 11)
+moc_*.cpp
+ui_*.h
+qrc_*.cpp
+*.pro.user
+Chapter11/yolov3.weights

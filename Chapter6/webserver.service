@@ -1,0 +1,14 @@
+[Unit]
+Description=Web Server
+
+[Service]
+Type=simple
+User=pi
+ExecStart=/home/pi/webserver 8000
+TimeoutSec=0
+StandardOutput=tty
+RemainAfterExit=yes
+WorkingDirectory=/home/pi
+
+[Install]
+WantedBy=multi-user.target
