@@ -2,6 +2,8 @@
 
 출판사 제이펍(Jpub)을 통해 출판한 《AI 시대를 위한 리눅스 프로그래밍 with 라즈베리 파이 (3rd Edition)》의 공식 예제 소스 코드 저장소입니다.
 
+![책 표지](BookCover2.jpg)
+
 ## 개발 및 테스트 환경
 
 * **하드웨어:** Raspberry Pi 5 (64-bit, aarch64)
